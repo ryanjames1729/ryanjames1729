@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ryan James</h1>
-<h3 align="center">A PK-12 Senior Digital Facilitator and Aspiring Web Dev</h3>
+<h3 align="center">A Director of Technology and Aspiring Web Dev</h3>
 
 
 - 🔭 I’m currently working on a **Collaborative ToDo App for Teachers and Students** using Liveblocks!
